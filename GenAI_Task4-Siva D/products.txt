@@ -1,0 +1,4 @@
+ProductName|Price
+SD|500
+SG|1000
+KP|1500
